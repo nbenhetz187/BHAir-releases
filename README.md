@@ -14,7 +14,7 @@ Free to use.
 
 <sub>Windows 11 · Trial version · [עברית](#hebrew)</sub>
 
-https://github.com/user-attachments/assets/c092397c-950c-4d0f-9d9f-c7a203a3391a
+<video src="https://github.com/user-attachments/assets/c092397c-950c-4d0f-9d9f-c7a203a3391a" controls muted playsinline width="100%"></video>
 
 <sub><a href="https://nbenhetz187.github.io/BHAir-releases/watch.html">Watch in full quality</a></sub>
 
