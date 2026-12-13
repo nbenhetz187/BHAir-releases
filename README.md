@@ -1,28 +1,70 @@
+<div align="center">
+
+<img src="media/logo.png" alt="BH Air logo" width="96">
+
 # BH Air
 
-[עברית](#hebrew)
+**Different devices. One clipboard.**
+
+Copy on your iPhone or iPad, paste on your Windows PC, and the other way around.<br>
+BH Air also keeps a history of what you copy, so you can find it again later.<br>
+Free to use.
 
 [![Download for Windows](download-en.svg)](https://github.com/nbenhetz187/BHAir-releases/releases/latest/download/BHAir-Setup.exe)
 
-*Trial version*
+<sub>Windows 11 · Trial version · [עברית](#hebrew)</sub>
 
-## What it is
+<a href="https://github.com/nbenhetz187/BHAir-releases/blob/main/media/BH-Air-launch.mp4"><img src="media/video-poster.jpg" alt="Watch the BH Air launch video" width="100%"></a>
 
-Clipboard history for Windows 11, with an iPhone link. Free.
+<sub><a href="https://github.com/nbenhetz187/BHAir-releases/blob/main/media/BH-Air-launch.mp4">Watch the launch video</a> (under a minute, with sound)</sub>
 
-- **Everything you copy is kept:** text, links, pictures and files.
-- **Ctrl+Alt+V** opens it. Search, pin and sort into boards.
-- **iPhone:** send from iPhone to PC and back, using two Apple Shortcuts. On the same Wi-Fi, or on a network your PC creates.
-- **Privacy:** your history stays on your PC, with no account and no cloud. The app checks GitHub for new versions; you can turn that off.
-- **Hebrew and English.**
+</div>
+
+## Why BH Air
+
+**Move things between your devices.** Send text, links, photos and files from an iPhone or iPad to your PC, or bring the last thing you copied on the PC back. Each transfer is one tap on an Apple Shortcut; nothing syncs by itself, and there is no app to install on the phone. Files can be up to 2 GB.
+
+**A clipboard history that goes further.** Press **Ctrl+Alt+V** to see what you copied: text, links, pictures and files. Search it, pin items, sort them into boards and add notes. Weeks of history, with no fixed limit on saved items.
+
+**Private by design.** Your history stays on your PC. No account, no cloud, no tracking. Items that password managers mark as private are not saved.
+
+**English and Hebrew**, following your Windows language, with full right-to-left support.
 
 ## Install
 
-1. Click "Download".
-2. Run `BHAir-Setup.exe`.
-3. Windows may show a warning because the installer is not signed yet: "More info", then "Run anyway".
+1. [Download `BHAir-Setup.exe`](https://github.com/nbenhetz187/BHAir-releases/releases/latest/download/BHAir-Setup.exe) and run it.
+2. The installer is not signed yet, so Windows may say "Windows protected your PC". Click **More info**, then **Run anyway**.
+3. Finish the setup. BH Air runs in the background, with a blue icon next to the clock (it may be behind the small **^** arrow).
 
-Something not working? Open a report in the Issues tab.
+## Connect your iPhone or iPad
+
+1. Press **Ctrl+Alt+V** and click the phone button at the top.
+2. Follow the on-screen guide. You scan codes with the camera to add two Shortcuts, **Send to PC** and **Get from PC**, and to connect them to your PC.
+3. If Windows asks about the firewall, allow BH Air.
+
+**Connection:** the PC and the phone must be on the same Wi-Fi. On public networks (campus, café, office), where devices often can't see each other, your PC creates its own Wi-Fi network and the phone joins it.
+
+## Requirements
+
+- Windows 11, 64-bit
+- For transfers: an iPhone or iPad with Apple's Shortcuts app
+
+## Questions
+
+**Does it sync automatically?**
+No. iOS does not let apps read the clipboard in the background, so you choose what to send or get.
+
+**How long is history kept?**
+One month by default. You can change it from the icon next to the clock. Pinned items and items on a board are not deleted automatically.
+
+**Is the transfer encrypted?**
+Not by BH Air. Content goes directly between your devices over the local network, so use a Wi-Fi you trust, or the network your PC creates.
+
+**Does it connect to the internet?**
+It checks GitHub for new versions. You can turn that off.
+
+**Something not working?**
+[Open a report](https://github.com/nbenhetz187/BHAir-releases/issues). A screenshot helps a lot.
 
 ---
 
