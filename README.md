@@ -47,11 +47,11 @@ https://github.com/user-attachments/assets/f9ee53d0-553a-4749-abaa-1c44b5924a85
 
 ## Screenshots
 
-<img src="media/shot-history-en.png" alt="BH Air history window with text, a link, a picture, files, a pinned item and two boards" width="100%">
-<sub>Press Ctrl+Alt+V: everything you copied, with boards, a pinned item and a note.</sub>
+<p><img src="media/shot-history-en.png" alt="BH Air history window with text, a link, a picture, files, a pinned item and two boards" width="100%"><br>
+<sub>Press Ctrl+Alt+V: everything you copied, with boards, a pinned item and a note.</sub></p>
 
-<img src="media/shot-search-en.png" alt="Searching the history for the word garden" width="100%">
-<sub>Search finds it again, even if you copied it last week.</sub>
+<p><img src="media/shot-search-en.png" alt="Searching the history for the word garden" width="100%"><br>
+<sub>Search finds it again, even if you copied it last week.</sub></p>
 
 <p align="center"><img src="media/shot-guide-en.png" alt="The setup guide showing a code to add the Send to PC shortcut" width="70%"><br>
 <sub>A step-by-step guide connects your iPhone or iPad.</sub></p>
@@ -186,7 +186,7 @@ Windows Settings, Apps, BH Air, Uninstall. Your history is stored separately in 
 <h3>דרישות מערכת</h3>
 
 <ul>
-<li>Windows 11, ‏64 ביט.</li>
+<li>מערכת הפעלה: Windows 11, ‏64 ביט.</li>
 <li>להעברה בין מכשירים: אייפון או אייפד עם אפליקציית "קיצורים" של Apple.</li>
 <li>לרשת ציבורית: מחשב שה-Wi-Fi שלו יכול להפעיל "נקודה חמה ניידת" של Windows.</li>
 </ul>
