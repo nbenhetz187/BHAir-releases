@@ -49,11 +49,11 @@ https://github.com/user-attachments/assets/f9ee53d0-553a-4749-abaa-1c44b5924a85
 
 ### Your clipboard, right where you work.
 
-<p><a href="media/product-hero.png"><img src="media/product-hero.png" alt="A document open on Windows 11 with the BH Air clipboard history along the bottom of the screen" width="100%"></a></p>
+<p><a href="https://nbenhetz187.github.io/BHAir-releases/media/product-hero.png"><img src="media/product-hero.png" alt="A document open on Windows 11 with the BH Air clipboard history along the bottom of the screen" width="100%"></a></p>
 
 ### Search it. Pin it. Use it again.
 
-<p><a href="media/product-search.png"><img src="media/product-search.png" alt="BH Air searching the history, with a pinned item and the menu for moving an item to a board" width="100%"></a></p>
+<p><a href="https://nbenhetz187.github.io/BHAir-releases/media/product-search.png"><img src="media/product-search.png" alt="BH Air searching the history, with a pinned item and the menu for moving an item to a board" width="100%"></a></p>
 
 <sub>The real BH Air interface, shown in an illustrative setup with sample content. Click a picture to see it full size.</sub>
 
@@ -153,11 +153,11 @@ Windows Settings, Apps, BH Air, Uninstall. Your history is stored separately in 
 
 <h4>הלוח שלכם, בדיוק איפה שאתם עובדים.</h4>
 
-<p><a href="media/product-hero.png"><img src="media/product-hero.png" alt="מסמך פתוח ב-Windows 11 והיסטוריית ההעתקות של BH Air בתחתית המסך" width="100%"></a></p>
+<p><a href="https://nbenhetz187.github.io/BHAir-releases/media/product-hero.png"><img src="media/product-hero.png" alt="מסמך פתוח ב-Windows 11 והיסטוריית ההעתקות של BH Air בתחתית המסך" width="100%"></a></p>
 
 <h4>מחפשים. נועצים. משתמשים שוב.</h4>
 
-<p><a href="media/product-search.png"><img src="media/product-search.png" alt="חיפוש בהיסטוריה של BH Air, פריט נעוץ ותפריט להעברה ללוח" width="100%"></a></p>
+<p><a href="https://nbenhetz187.github.io/BHAir-releases/media/product-search.png"><img src="media/product-search.png" alt="חיפוש בהיסטוריה של BH Air, פריט נעוץ ותפריט להעברה ללוח" width="100%"></a></p>
 
 <p><sub>ממשק התוכנה האמיתי, בסביבת המחשה עם תוכן לדוגמה. לחיצה על תמונה פותחת אותה בגודל מלא.</sub></p>
 
