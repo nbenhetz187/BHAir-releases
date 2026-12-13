@@ -47,16 +47,15 @@ https://github.com/user-attachments/assets/f9ee53d0-553a-4749-abaa-1c44b5924a85
 
 ## Screenshots
 
-<p><img src="media/shot-history-en.png" alt="BH Air history window with text, a link, a picture, files, a pinned item and two boards" width="100%"><br>
-<sub>Press Ctrl+Alt+V: everything you copied, with boards, a pinned item and a note.</sub></p>
+### Your clipboard, right where you work.
 
-<p><img src="media/shot-search-en.png" alt="Searching the history for the word garden" width="100%"><br>
-<sub>Search finds it again, even if you copied it last week.</sub></p>
+<p><a href="media/product-hero.png"><img src="media/product-hero.png" alt="A document open on Windows 11 with the BH Air clipboard history along the bottom of the screen" width="100%"></a></p>
 
-<p align="center"><img src="media/shot-guide-en.png" alt="The setup guide showing a code to add the Send to PC shortcut" width="70%"><br>
-<sub>A step-by-step guide connects your iPhone or iPad.</sub></p>
+### Search it. Pin it. Use it again.
 
-<sub>Real app screens with sample content.</sub>
+<p><a href="media/product-search.png"><img src="media/product-search.png" alt="BH Air searching the history, with a pinned item and the menu for moving an item to a board" width="100%"></a></p>
+
+<sub>The real BH Air interface, shown in an illustrative setup with sample content. Click a picture to see it full size.</sub>
 
 ## Install
 
@@ -152,16 +151,15 @@ Windows Settings, Apps, BH Air, Uninstall. Your history is stored separately in 
 
 <h3>צילומי מסך</h3>
 
-<p><img src="media/shot-history-he.png" alt="חלון ההיסטוריה של BH Air עם טקסט, קישור, תמונה, קבצים, פריט נעוץ ושני לוחות" width="100%"><br>
-<sub>לוחצים Ctrl+Alt+V: כל מה שהעתקתם, עם לוחות, פריט נעוץ והערה.</sub></p>
+<h4>הלוח שלכם, בדיוק איפה שאתם עובדים.</h4>
 
-<p><img src="media/shot-search-he.png" alt="חיפוש המילה גן בהיסטוריה" width="100%"><br>
-<sub>החיפוש מוצא את זה שוב, גם אם העתקתם בשבוע שעבר.</sub></p>
+<p><a href="media/product-hero.png"><img src="media/product-hero.png" alt="מסמך פתוח ב-Windows 11 והיסטוריית ההעתקות של BH Air בתחתית המסך" width="100%"></a></p>
 
-<p align="center"><img src="media/shot-guide-he.png" alt="מדריך ההגדרה עם קוד להוספת הקיצור Send to PC" width="70%"><br>
-<sub>מדריך צעד אחר צעד מחבר את האייפון או האייפד.</sub></p>
+<h4>מחפשים. נועצים. משתמשים שוב.</h4>
 
-<p><sub>מסכים אמיתיים מהתוכנה, עם תוכן לדוגמה.</sub></p>
+<p><a href="media/product-search.png"><img src="media/product-search.png" alt="חיפוש בהיסטוריה של BH Air, פריט נעוץ ותפריט להעברה ללוח" width="100%"></a></p>
+
+<p><sub>ממשק התוכנה האמיתי, בסביבת המחשה עם תוכן לדוגמה. לחיצה על תמונה פותחת אותה בגודל מלא.</sub></p>
 
 <h3>התקנה</h3>
 
