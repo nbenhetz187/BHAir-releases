@@ -82,7 +82,7 @@ BH Air runs in the background, with a small blue icon next to the clock (it may 
 
 ## Privacy and security
 
-- Your history stays on your PC. BH Air has no server, no account and no tracking.
+- Your history stays on your PC. BH Air has no cloud server, no account and no tracking.
 - **Transfers are not encrypted by BH Air.** Content goes directly between your devices over the local network, so use a network you trust, or the one your PC creates.
 - The phone connection is off until you turn it on. It needs your private connection key and answers only on networks you approve.
 - The shortcuts keep a small connection file in your own iCloud Drive.
@@ -194,7 +194,7 @@ Windows Settings, Apps, BH Air, Uninstall. Your history is stored separately in 
 <h3>פרטיות ואבטחה</h3>
 
 <ul>
-<li>ההיסטוריה נשארת במחשב. אין ל-BH Air שרת, חשבון או מעקב.</li>
+<li>ההיסטוריה נשארת במחשב. אין ל-BH Air שרת באינטרנט, חשבון או מעקב.</li>
 <li><strong>BH Air לא מצפין את ההעברה.</strong> התוכן עובר ישירות בין המכשירים ברשת המקומית, ולכן כדאי להשתמש ברשת שסומכים עליה, או ברשת שהמחשב יוצר.</li>
 <li>החיבור לטלפון כבוי עד שמפעילים אותו. הוא דורש את מפתח החיבור הפרטי שלכם ועונה רק ברשתות שאישרתם.</li>
 <li>קיצורי הדרך שומרים קובץ חיבור קטן ב-iCloud Drive שלכם.</li>
@@ -214,7 +214,7 @@ Windows Settings, Apps, BH Air, Uninstall. Your history is stored separately in 
 חודש כברירת מחדל. אפשר לשנות דרך הסמל של BH Air ליד השעון. פריטים נעוצים ופריטים בלוח לא נמחקים אוטומטית.</p>
 
 <p><strong>איך מסירים?</strong><br>
-הגדרות Windows, ‏"אפליקציות", ‏BH Air, ‏"הסר התקנה". ההיסטוריה נשמרת בנפרד ב-<code>%LOCALAPPDATA%\BHnook</code>, ואפשר למחוק גם את התיקייה הזו.</p>
+הגדרות Windows, ‏"אפליקציות", ‏BH Air, ‏"הסר התקנה". ההיסטוריה נשמרת בנפרד ב-‎<code>%LOCALAPPDATA%\BHnook</code>, ואפשר למחוק גם את התיקייה הזו.</p>
 
 <p><strong>משהו לא עובד?</strong><br>
 <a href="https://github.com/nbenhetz187/BHAir-releases/issues">פותחים פנייה</a>. צילום מסך עוזר מאוד.</p>
