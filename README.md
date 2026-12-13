@@ -14,9 +14,9 @@ Free to use.
 
 <sub>Windows 11 · Trial version · [עברית](#hebrew)</sub>
 
-<a href="https://github.com/nbenhetz187/BHAir-releases/blob/main/media/BH-Air-launch.mp4"><img src="media/video-poster.jpg" alt="Watch the BH Air launch video" width="100%"></a>
+<a href="https://nbenhetz187.github.io/BHAir-releases/watch.html"><img src="media/video-poster.jpg" alt="Watch the BH Air launch video" width="100%"></a>
 
-<sub><a href="https://github.com/nbenhetz187/BHAir-releases/blob/main/media/BH-Air-launch.mp4">Watch the launch video</a> (under a minute, with sound)</sub>
+<sub><a href="https://nbenhetz187.github.io/BHAir-releases/watch.html">Watch the launch video</a> (under a minute, with sound)</sub>
 
 </div>
 
